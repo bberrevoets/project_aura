@@ -112,7 +112,7 @@ build ID `2dcd878`; системное captive-окно открыло стра�
 ## Прямой MQTT и HA: фактические результаты
 
 До подключения для `aura_486F0490A994` было 0 devices / 0 entities. После
-подключения появился один MQTT device **Rankin Halo**, ID
+подключения появился один MQTT device **Aura 4,3″**, ID
 `6d2d5068cbb179eeaca9f9f5a6206f65`, 34 entities, `via_device_id=null`.
 Путь: Aura 192.168.88.54 → Mosquitto 192.168.88.20:18883 → HA;
 физический Hub 192.168.88.98 и Hub-совместимость в нём не участвуют.

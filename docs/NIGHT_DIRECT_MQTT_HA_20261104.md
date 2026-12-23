@@ -6,7 +6,7 @@
 
 ## Условия и покрытие
 
-4,3″, build `2dcd878`, 16 МГц, IP `192.168.88.54`; прямой путь Aura → Mosquitto → HA, без физического Hub. HA: Rankin Halo, MQTT `aura/046f48`.
+4,3″, build `2dcd878`, 16 МГц, IP `192.168.88.54`; прямой путь Aura → Mosquitto → HA, без физического Hub. HA: Aura 4,3″, MQTT `aura/046f48`.
 
 Наблюдатель на Mac/Ubuntu завершился самостоятельно со статусом `COMPLETE`: **2026-11-03 22:01:32.508 — 2026-11-04 08:01:32.954 UTC**, то есть **36 000,446 с**. В эти даты Europe/London совпадает с UTC. Unit `aura-night-ha-4_3-20261103.service` после завершения inactive/dead, Result=success.
 
